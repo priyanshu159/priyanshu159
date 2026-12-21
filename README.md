@@ -48,6 +48,8 @@
 - Matplotlib
 - Scikit-learn
 - TensorFlow
+- PyTorch
+- OpenCV
 
 ### ⚙️ Tools
 
@@ -59,6 +61,9 @@
 ---
 
 ## 📂 Featured Projects
+
+### 🏏 [Cricket Shot Classification Using Deep Learning](https://github.com/priyanshu159/Cricket_Shot_Classification)
+End-to-end video classification system that recognises 10 cricket batting shots. A fine-tuned MC3-18 model reaches 84.74% test accuracy and 84.72% macro F1, with Grad-CAM explainability, YOLO11n-pose skeleton visualisation and a Streamlit app.
 
 ### 💼 [InterviewGPT](https://github.com/priyanshu159/InterviewGPT)
 AI-powered interview preparation assistant that generates interview questions and helps users practice technical and HR interviews.
